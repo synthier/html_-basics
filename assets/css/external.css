@@ -1,0 +1,29 @@
+/*
+selector{
+property:value;
+property:value;
+}
+*/
+body{
+    background-color:burlywood;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    color:rgb(157, 255, 0);
+    text-align: center;
+}
+.container{
+    display:flex;
+    gap: 20px;
+    /* flex-direction:row; */
+    justify-content:center;
+
+}
+.service{
+    background-color:rgb(210, 51, 30);
+    border: 1px solid rgb(240, 141, 128);
+    padding: 20px;
+    flex: 250px;
+    
+}
+ 
